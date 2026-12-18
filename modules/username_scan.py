@@ -3,6 +3,10 @@ from modules.utils import search_google
 
 def run_username_scan(username):
     platforms = {
+        "Tinder": f*://tinder.com/{username}",
+        "Hinge": f*://hinge.co/{username}",
+        "Feeld": f*://feeld.co/{username)",
+        "AshleyMadison": f*://ashleymadison.com/{username}",
         "Twitter": f"https://twitter.com/{username}",
         "GitHub": f"https://github.com/{username}",
         "Reddit": f"https://www.reddit.com/user/{username}",
